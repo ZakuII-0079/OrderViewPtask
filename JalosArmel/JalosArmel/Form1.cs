@@ -8,18 +8,20 @@ namespace JalosArmel
         public Form1()
         {
             InitializeComponent();
-            orderWindow = new OrderWindow();
+            orderWindow = new OrderWindow(productWindow);
         }
 
         private void ViewPageBtn_Click(object sender, EventArgs e)
         {
+            productWindow.SetList();
             productWindow.ShowDialog();
-
-
         }
 
         private void OrderBtn_Click(object sender, EventArgs e)
         {
+
+            productWindow.SetList();
+            orderWindow.SetOrder();
             orderWindow.ShowDialog();
         }
     }

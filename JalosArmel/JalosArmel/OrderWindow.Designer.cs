@@ -62,9 +62,9 @@
             label3.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.Location = new Point(421, 53);
             label3.Name = "label3";
-            label3.Size = new Size(62, 25);
+            label3.Size = new Size(65, 25);
             label3.TabIndex = 2;
-            label3.Text = "Foods";
+            label3.Text = "Drinks";
             // 
             // FoodListClone
             // 

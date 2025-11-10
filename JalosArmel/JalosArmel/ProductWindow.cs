@@ -32,7 +32,6 @@ namespace JalosArmel
             addFoodWindow = new AddFoodWindow(this);
             removeFoodWindow = new RemoveFoodWindow(this);
 
-
         }
 
         private void AddFood_Click(object sender, EventArgs e)
