@@ -1,0 +1,17 @@
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net9.0-windows\JalosArmel.exe
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net9.0-windows\JalosArmel.deps.json
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net9.0-windows\JalosArmel.runtimeconfig.json
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net9.0-windows\JalosArmel.dll
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net9.0-windows\JalosArmel.pdb
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.Form1.resources
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.csproj.GenerateResource.cache
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.AssemblyInfoInputs.cache
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.AssemblyInfo.cs
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.csproj.CoreCompileInputs.cache
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.sourcelink.json
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.dll
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\refint\JalosArmel.dll
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.pdb
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\JalosArmel.genruntimeconfig.cache
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net9.0-windows\ref\JalosArmel.dll
