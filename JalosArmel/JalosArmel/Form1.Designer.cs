@@ -28,12 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            ViewPageBtn = new Button();
+            OrderBtn = new Button();
+            SuspendLayout();
+            // 
+            // ViewPageBtn
+            // 
+            ViewPageBtn.Location = new Point(144, 36);
+            ViewPageBtn.Name = "ViewPageBtn";
+            ViewPageBtn.Size = new Size(212, 83);
+            ViewPageBtn.TabIndex = 0;
+            ViewPageBtn.Text = "View Products";
+            ViewPageBtn.UseVisualStyleBackColor = true;
+            ViewPageBtn.Click += ViewPageBtn_Click;
+            // 
+            // OrderBtn
+            // 
+            OrderBtn.Location = new Point(144, 156);
+            OrderBtn.Name = "OrderBtn";
+            OrderBtn.Size = new Size(212, 83);
+            OrderBtn.TabIndex = 1;
+            OrderBtn.Text = "Order";
+            OrderBtn.UseVisualStyleBackColor = true;
+            OrderBtn.Click += OrderBtn_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(519, 313);
+            Controls.Add(OrderBtn);
+            Controls.Add(ViewPageBtn);
+            Name = "Form1";
+            Text = "Food Order Service";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button ViewPageBtn;
+        private Button OrderBtn;
     }
 }

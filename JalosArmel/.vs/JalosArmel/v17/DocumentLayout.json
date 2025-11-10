@@ -3,8 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2275717A-267C-45B7-8F80-ABF87B5AE6D8}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2275717A-267C-45B7-8F80-ABF87B5AE6D8}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\orderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\orderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\addfoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\addfoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\productwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\productwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\jalosarmel\\processorderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\processorderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\jalosarmel\\orderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\orderwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\removefoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\removefoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\jalosarmel\\productwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\productwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|c:\\users\\rowbo\\onedrive\\desktop\\documents\\orderviewptask\\jalosarmel\\jalosarmel\\removefoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\removefoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\jalosarmel\\addfoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0B1DA734-52A8-4389-AA2C-48038CC62E4E}|JalosArmel\\JalosArmel.csproj|solutionrelative:jalosarmel\\addfoodwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +59,137 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\Form1.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\Form1.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\Form1.cs",
+              "RelativeToolTip": "JalosArmel\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:13:06.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderWindow.cs",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\OrderWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\OrderWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\OrderWindow.cs",
+              "RelativeToolTip": "JalosArmel\\OrderWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:39:36.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddFoodWindow.cs",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\AddFoodWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\AddFoodWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\AddFoodWindow.cs",
+              "RelativeToolTip": "JalosArmel\\AddFoodWindow.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:18:05.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductWindow.cs",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProductWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\ProductWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProductWindow.cs",
+              "RelativeToolTip": "JalosArmel\\ProductWindow.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:05:49.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProcessOrderWindow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProcessOrderWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\ProcessOrderWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProcessOrderWindow.cs [Design]",
+              "RelativeToolTip": "JalosArmel\\ProcessOrderWindow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:40:09.163Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderWindow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\OrderWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\OrderWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\OrderWindow.cs [Design]",
+              "RelativeToolTip": "JalosArmel\\OrderWindow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:35:23.725Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductWindow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProductWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\ProductWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\ProductWindow.cs [Design]",
+              "RelativeToolTip": "JalosArmel\\ProductWindow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:11:49.526Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RemoveFoodWindow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\RemoveFoodWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\RemoveFoodWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\RemoveFoodWindow.cs [Design]",
+              "RelativeToolTip": "JalosArmel\\RemoveFoodWindow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T08:54:18.088Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\Form1.cs",
               "RelativeDocumentMoniker": "JalosArmel\\Form1.cs",
-              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\Form1.cs [Design]*",
-              "RelativeToolTip": "JalosArmel\\Form1.cs [Design]*",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\Form1.cs [Design]",
+              "RelativeToolTip": "JalosArmel\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T08:38:56.187Z",
+              "WhenOpened": "2025-11-08T08:35:51.866Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RemoveFoodWindow.cs",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\RemoveFoodWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\RemoveFoodWindow.cs",
+              "ToolTip": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\RemoveFoodWindow.cs",
+              "RelativeToolTip": "JalosArmel\\RemoveFoodWindow.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:27:51.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddFoodWindow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rowbo\\OneDrive\\Desktop\\Documents\\OrderViewPtask\\JalosArmel\\JalosArmel\\AddFoodWindow.cs",
+              "RelativeDocumentMoniker": "JalosArmel\\AddFoodWindow.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\JalosArmel\\JalosArmel\\AddFoodWindow.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Admin\\source\\repos\\JalosArmel\\JalosArmel\\AddFoodWindow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T08:50:06.927Z"
             }
           ]
         }
