@@ -66,14 +66,14 @@
             RemoveOrder.Name = "RemoveOrder";
             RemoveOrder.Size = new Size(75, 23);
             RemoveOrder.TabIndex = 3;
-            RemoveOrder.Text = "Add";
+            RemoveOrder.Text = "Remove";
             RemoveOrder.UseVisualStyleBackColor = true;
             // 
             // ProcessOrderWindow
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(346, 450);
             Controls.Add(RemoveOrder);
             Controls.Add(AddOrder);
             Controls.Add(OrderInput);

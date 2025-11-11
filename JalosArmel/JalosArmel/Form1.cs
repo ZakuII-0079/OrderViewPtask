@@ -13,14 +13,14 @@ namespace JalosArmel
 
         private void ViewPageBtn_Click(object sender, EventArgs e)
         {
-            productWindow.SetList();
+            productWindow.SetFoodList();
             productWindow.ShowDialog();
         }
 
         private void OrderBtn_Click(object sender, EventArgs e)
         {
 
-            productWindow.SetList();
+            productWindow.SetFoodList();
             orderWindow.SetOrder();
             orderWindow.ShowDialog();
         }

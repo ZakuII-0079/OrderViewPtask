@@ -16,11 +16,14 @@ namespace JalosArmel
         public ICollection foodCollection;
         public Hashtable foodList;
 
-        ICollection drinkCollection;
-        Hashtable drinkList;
+        public ICollection drinkCollection;
+        public Hashtable drinkList;
 
         AddFoodWindow addFoodWindow;
+        AddDrinksWindow addDrinksWindow;
+
         RemoveFoodWindow removeFoodWindow;
+        RemoveDrinkWindow removeDrinksWindow;
 
 
         public ProductWindow()
@@ -30,17 +33,24 @@ namespace JalosArmel
             drinkList = new Hashtable();
 
             addFoodWindow = new AddFoodWindow(this);
+            addDrinksWindow = new AddDrinksWindow(this);
+
             removeFoodWindow = new RemoveFoodWindow(this);
+            removeDrinksWindow = new RemoveDrinkWindow(this);
 
         }
 
         private void AddFood_Click(object sender, EventArgs e)
         {
             addFoodWindow.ShowDialog();
-            
+
+        }
+        private void DrinkAdd_Click(object sender, EventArgs e)
+        {
+            addDrinksWindow.ShowDialog();
         }
 
-        public void SetList()
+        public void SetFoodList()
         {
             FoodList.Clear();
             foodCollection = foodList.Keys;
@@ -50,12 +60,28 @@ namespace JalosArmel
             }
         }
 
+        public void SetDrinkList()
+        {
+            DrinkList.Clear();
+            drinkCollection = drinkList.Keys;
+            foreach (string key in drinkCollection)
+            {
+                DrinkList.Items.Add(key + ": " + "$" + drinkList[key].ToString());
+            }
+        }
+
         private void RemoveFood_Click(object sender, EventArgs e)
         {
             removeFoodWindow.ShowDialog();
         }
 
-        public ListView getListView() {
+        private void DrinkRemove_Click(object sender, EventArgs e)
+        {
+            removeDrinksWindow.ShowDialog();
+        }
+
+        public ListView getFoodListView()
+        {
             return this.FoodList;
         }
     }

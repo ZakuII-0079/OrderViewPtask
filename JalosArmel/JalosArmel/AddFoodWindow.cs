@@ -32,7 +32,7 @@ namespace JalosArmel
 
             if (!productWindow.foodList.ContainsKey(foodName)) {
                 productWindow.foodList.Add(foodName, foodPrice);
-                productWindow.SetList();
+                productWindow.SetFoodList();
 
                 Result.Text = "Item Added To List";
             }

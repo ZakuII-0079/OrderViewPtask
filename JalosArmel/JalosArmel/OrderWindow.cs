@@ -13,12 +13,18 @@ namespace JalosArmel
 {
     public partial class OrderWindow : Form
     {
-        private ProductWindow _productWindow;
+        Hashtable foodList;
+        Hashtable drinkList;
+        ICollection foodCollection;
+        ICollection drinkCollection;
 
-        public OrderWindow(ProductWindow productWindow)
+        private ProductWindow productWindow;
+
+
+        public OrderWindow(ProductWindow prodWindow)
         {
             InitializeComponent();
-            _productWindow = productWindow;
+            productWindow = prodWindow;
             SetOrder();
         }
 
@@ -30,14 +36,22 @@ namespace JalosArmel
 
         public void SetOrder()
         {
-            Hashtable foodList = _productWindow.foodList;
+            foodList = productWindow.foodList;
+            drinkList = productWindow.drinkList;
 
             FoodListClone.Clear();
+            DrinkListClone.Clear();
 
-            ICollection foodCollection = foodList.Keys;
+            foodCollection = foodList.Keys;
+            drinkCollection = drinkList.Keys;
+
             foreach (string key in foodCollection)
             {
                 FoodListClone.Items.Add(key + ": " + "$" + foodList[key].ToString());
+            }
+
+            foreach (string key in drinkCollection) {
+                DrinkListClone.Items.Add(key + ": " + "$" + drinkList[key].ToString());
             }
         }
     }

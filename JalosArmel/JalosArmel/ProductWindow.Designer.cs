@@ -115,6 +115,7 @@
             DrinkAdd.TabIndex = 7;
             DrinkAdd.Text = "Add";
             DrinkAdd.UseVisualStyleBackColor = true;
+            DrinkAdd.Click += DrinkAdd_Click;
             // 
             // DrinkRemove
             // 
@@ -124,6 +125,7 @@
             DrinkRemove.TabIndex = 8;
             DrinkRemove.Text = "Remove";
             DrinkRemove.UseVisualStyleBackColor = true;
+            DrinkRemove.Click += DrinkRemove_Click;
             // 
             // ProductWindow
             // 

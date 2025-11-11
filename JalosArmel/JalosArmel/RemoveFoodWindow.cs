@@ -31,7 +31,7 @@ namespace JalosArmel
             {
                 productWindow.foodList.Remove(foodName);
                 Result.Text = "Item Removed From List";
-                productWindow.SetList();
+                productWindow.SetFoodList();
             }
             else
             {

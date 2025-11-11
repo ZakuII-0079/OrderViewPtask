@@ -41,3 +41,5 @@ C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\b
 C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\bin\Debug\net8.0-windows\JalosArmel.pdb
 C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net8.0-windows\JalosArmel.genruntimeconfig.cache
 C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net8.0-windows\ref\JalosArmel.dll
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net8.0-windows\JalosArmel.AddDrinksWindow.resources
+C:\Users\rowbo\OneDrive\Desktop\Documents\OrderViewPtask\JalosArmel\JalosArmel\obj\Debug\net8.0-windows\JalosArmel.RemoveDrinkWindow.resources
