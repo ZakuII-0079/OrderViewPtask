@@ -13,17 +13,19 @@ namespace JalosArmel
 {
     public partial class OrderWindow : Form
     {
-        Hashtable foodList;
-        Hashtable drinkList;
+        public Hashtable foodList;
+        public Hashtable drinkList;
         ICollection foodCollection;
         ICollection drinkCollection;
 
-        private ProductWindow productWindow;
+        ProductWindow productWindow;
+        ProcessOrderWindow processOrderWindow;
 
 
         public OrderWindow(ProductWindow prodWindow)
         {
             InitializeComponent();
+            processOrderWindow = new ProcessOrderWindow(this);
             productWindow = prodWindow;
             SetOrder();
         }
@@ -31,7 +33,7 @@ namespace JalosArmel
 
         private void Order_Click(object sender, EventArgs e)
         {
-
+            processOrderWindow.ShowDialog();
         }
 
         public void SetOrder()

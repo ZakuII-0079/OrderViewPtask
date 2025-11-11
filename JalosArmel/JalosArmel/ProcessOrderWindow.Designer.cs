@@ -32,6 +32,10 @@
             OrderInput = new TextBox();
             AddOrder = new Button();
             RemoveOrder = new Button();
+            OrderListView = new ListView();
+            Price = new Label();
+            FinalizeOrder = new Button();
+            Total = new Label();
             SuspendLayout();
             // 
             // label1
@@ -59,6 +63,7 @@
             AddOrder.TabIndex = 2;
             AddOrder.Text = "Add";
             AddOrder.UseVisualStyleBackColor = true;
+            AddOrder.Click += AddOrder_Click;
             // 
             // RemoveOrder
             // 
@@ -69,11 +74,54 @@
             RemoveOrder.Text = "Remove";
             RemoveOrder.UseVisualStyleBackColor = true;
             // 
+            // OrderListView
+            // 
+            OrderListView.Location = new Point(22, 86);
+            OrderListView.Name = "OrderListView";
+            OrderListView.Size = new Size(121, 297);
+            OrderListView.TabIndex = 4;
+            OrderListView.UseCompatibleStateImageBehavior = false;
+            OrderListView.View = View.List;
+            // 
+            // Price
+            // 
+            Price.AutoSize = true;
+            Price.ImageAlign = ContentAlignment.MiddleLeft;
+            Price.Location = new Point(197, 86);
+            Price.Name = "Price";
+            Price.Size = new Size(13, 15);
+            Price.TabIndex = 6;
+            Price.Text = "0";
+            // 
+            // FinalizeOrder
+            // 
+            FinalizeOrder.Location = new Point(161, 104);
+            FinalizeOrder.Name = "FinalizeOrder";
+            FinalizeOrder.Size = new Size(75, 23);
+            FinalizeOrder.TabIndex = 7;
+            FinalizeOrder.Text = "Finalize";
+            FinalizeOrder.UseVisualStyleBackColor = true;
+            FinalizeOrder.Click += FinalizeOrder_Click;
+            // 
+            // Total
+            // 
+            Total.AutoSize = true;
+            Total.ImageAlign = ContentAlignment.MiddleLeft;
+            Total.Location = new Point(161, 86);
+            Total.Name = "Total";
+            Total.Size = new Size(36, 15);
+            Total.TabIndex = 8;
+            Total.Text = "Total:";
+            // 
             // ProcessOrderWindow
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(346, 450);
+            Controls.Add(Total);
+            Controls.Add(FinalizeOrder);
+            Controls.Add(Price);
+            Controls.Add(OrderListView);
             Controls.Add(RemoveOrder);
             Controls.Add(AddOrder);
             Controls.Add(OrderInput);
@@ -90,5 +138,9 @@
         private TextBox OrderInput;
         private Button AddOrder;
         private Button RemoveOrder;
+        private ListView OrderListView;
+        private Label Price;
+        private Button FinalizeOrder;
+        private Label Total;
     }
 }
